@@ -1,0 +1,10 @@
+openap
+pandas
+matplotlib
+seaborn
+numpy
+scipy
+scikit-learn
+torch
+gpytorch
+pyarrow

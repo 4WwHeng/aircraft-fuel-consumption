@@ -221,3 +221,18 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# ADDED BY USER
+# Data
+data/
+*.parquet
+*.csv
+
+# Model checkpoints
+*.pt
+*.pth
+*.pkl
+
+# Generated outputs
+outputs/
+clean_outputs/
